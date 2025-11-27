@@ -1,0 +1,24 @@
+.row{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin: 30px;
+}
+.row p{
+    text-align: justify;
+}
+.container h1{
+    text-align: center;
+    margin-top: 10px;
+}
+@media (max-width: 900px) {
+    .row {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+@media (max-width: 600px) {
+    .row {
+        grid-template-columns: 1fr;
+    }
+    
+}

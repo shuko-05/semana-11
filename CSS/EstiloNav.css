@@ -1,0 +1,134 @@
+nav.barra {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+  background: #050505;  
+  color: #252525;
+  z-index: 999;
+  box-shadow: 0 2px 6px rgba(26, 26, 26, 0.3);
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+nav.barra .enlace {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  color: inherit;
+}
+nav.barra .navbar-logo {
+  height: 44px;
+  width: 100px;
+  display: block;
+}
+
+ul.navbar {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 18px;
+  align-items: center;
+}
+
+ul.navbar li {
+  margin: 0 6px;
+  padding: 0;
+}
+ul.navbar li a {
+  display: block;
+  padding: 8px 12px;
+  text-decoration: none;
+  color: #f5f5f5;
+  font-weight: 600;
+  letter-spacing: .4px;
+  transition: background .17s, color .17s, transform .00s;
+  border-radius: 6px;
+  font-size: 16px;
+}
+.navbar li a i {
+    margin-right: 10px;   
+    font-size: 15px;       
+    vertical-align:baseline; 
+}
+
+ul.navbar li a:hover {
+  background: rgba(255, 255, 255, 0.192);
+  color: #262726;
+  transform: translateY(-1px);
+}
+
+ul.navbar li a.active {
+  background: rgba(255,255,255,0.08);
+  box-shadow: inset 0 -3px 0 rgba(255,255,255,0.06);
+}
+
+label.checkbtn {
+  display: none;
+  cursor: pointer;
+  user-select: none;
+  font-size: 26px;
+  padding: 6px 10px;
+}
+
+#check {
+  display: none;
+}
+
+.contenido {
+  margin-top: 80px; 
+  padding: 20px;
+}
+
+@media (max-width: 768px) {
+  label.checkbtn {
+    display: block;
+    color: #9ca5cc;
+  }
+
+  ul.navbar {
+    position: fixed;
+    top: 64px;
+    right: 0;
+    width: 220px;
+    max-width: 85%;
+    height: calc(100% - 64px);
+    background: #181818;
+    flex-direction: column;
+    gap: 6px;
+    padding: 14px;
+    transform: translateX(100%);
+    transition: transform .22s ease;
+    box-shadow: -6px 0 20px rgba(0,0,0,0.4);
+  }
+
+  #check:checked ~ nav.barra ul.navbar {
+    transform: translateX(0);
+  }
+
+  ul.navbar li a {
+    padding: 12px 14px;
+    font-size: 10px;
+  }
+
+  nav.barra .navbar-logo {
+    height: 36px;
+  }
+}
+
+footer {
+  padding: 20px;
+  text-align: center;
+  color: #000000;
+  background: #999999;
+}
+
+label.checkbtn i {
+  font-size: 20px;
+  pointer-events: none;
+}
